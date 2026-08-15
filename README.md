@@ -336,7 +336,7 @@ Add sales reports and analytics
 
 👨‍💻 Author
 
-Rahul Kumar
+Rahul Kushwaha
 
 This project was developed as a Python GUI project to demonstrate a practical restaurant billing workflow.
 
